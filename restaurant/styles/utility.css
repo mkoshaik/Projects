@@ -1,0 +1,13 @@
+:root {
+  --primary-orange: #ff6b35;
+  --primary-red: #e63946;
+  --dark-brown: #2d1810;
+  --light-cream: #fff8f0;
+  --accent-green: #52b788;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

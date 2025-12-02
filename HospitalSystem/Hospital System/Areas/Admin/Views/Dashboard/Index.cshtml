@@ -1,0 +1,111 @@
+﻿@using HospitalSystem.Models
+@{
+    ViewData["Title"] = "لوحة التحكم";
+    Layout = "_AdminLayout";
+}
+
+<!-- إحصائيات عامة -->
+<div class="row">
+    <div class="col-md-3">
+        <div class="stat-card primary">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <h6>الأطباء</h6>
+                    <h2>@ViewBag.DoctorsCount</h2>
+                </div>
+                <i class="fas fa-user-md fa-3x opacity-50"></i>
+            </div>
+            <a asp-controller="Doctor" asp-action="Index" class="text-white small">
+                عرض الكل <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card success">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <h6>المرضى</h6>
+                    <h2>@ViewBag.PatientsCount</h2>
+                </div>
+                <i class="fas fa-users fa-3x opacity-50"></i>
+            </div>
+            <a asp-controller="Patients" asp-action="Index" class="text-white small">
+                عرض الكل <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card warning">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <h6>مواعيد اليوم</h6>
+                    <h2>@ViewBag.TodayAppointments</h2>
+                </div>
+                <i class="fas fa-calendar-check fa-3x opacity-50"></i>
+            </div>
+            <a asp-controller="Appointments" asp-action="Index" class="text-white small">
+                عرض الكل <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="stat-card info">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <h6>العيادات</h6>
+                    <h2>@ViewBag.ClinicsCount</h2>
+                </div>
+                <i class="fas fa-clinic-medical fa-3x opacity-50"></i>
+            </div>
+            <a asp-controller="Clinics" asp-action="Index" class="text-white small">
+                عرض الكل <i class="fas fa-arrow-left"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- آخر المواعيد والمرضى -->
+<div class="row mt-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-calendar me-2"></i>آخر المواعيد
+            </div>
+            <div class="card-body p-0">
+                <table class="table table-hover mb-0">
+                    <tbody>
+                        @foreach (var appointment in ViewBag.RecentAppointments as List<Appointment>)
+                        {
+                            <tr>
+                                <td>@appointment.Patient?.Name</td>
+                                <td>@appointment.Doctor?.Name</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">
+                <i class="fas fa-user-plus me-2"></i>آخر المرضى المسجلين
+            </div>
+            <div class="card-body p-0">
+                <table class="table table-hover mb-0">
+                    <tbody>
+                        @foreach (var patient in ViewBag.RecentPatients as List<Patient>)
+                        {
+                            <tr>
+                                <td>@patient.Name</td>
+                                <td>@patient.Phone</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

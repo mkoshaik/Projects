@@ -1,0 +1,12 @@
+﻿@{
+    // تحديد الـ Layout بناءً على الـ Controller أو المسار
+    if (Context.Request.Path.StartsWithSegments("/Admin") ||
+        ViewContext.RouteData.Values["controller"]?.ToString() == "Staff")
+    {
+        Layout = "_AdminLayout";
+    }
+    else
+    {
+        Layout = "_Layout";
+    }
+}
