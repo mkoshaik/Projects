@@ -1,0 +1,66 @@
+﻿@using HospitalSystem.Models
+@model IEnumerable<Doctor>
+@{
+    ViewData["Title"] = "الأطباء";
+}
+
+<div class="container py-5">
+    <h2 class="text-center mb-4">
+        <i class="fas fa-user-md text-primary me-2"></i>
+        فريقنا الطبي
+    </h2>
+
+    <!-- فلتر التخصصات -->
+    <div class="row justify-content-center mb-4">
+        <div class="col-md-6">
+            <div class="btn-group d-flex flex-wrap justify-content-center" role="group">
+                <a asp-action="Doctors" class="btn btn-outline-primary @(string.IsNullOrEmpty(Context.Request.Query["specialization"]) ? "active" : "")">
+                    الكل
+                </a>
+                @foreach (var spec in ViewBag.Specializations as List<string>)
+                {
+                    <a asp-action="Doctors" asp-route-specialization="@spec"
+                       class="btn btn-outline-primary @(Context.Request.Query["specialization"] == spec ? "active" : "")">
+                        @spec
+                    </a>
+                }
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        @foreach (var doctor in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card card-custom h-100">
+                    <div class="card-body text-center">
+                        <div class="bg-gradient text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                             style="width: 100px; height: 100px; background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <i class="fas fa-user-md fa-3x"></i>
+                        </div>
+                        <h4 class="card-title">@doctor.Name</h4>
+                        <span class="badge bg-primary mb-2">@doctor.Specialization</span>
+                        <p><i class="fas fa-phone text-muted me-2"></i>@doctor.Phone</p>
+                        <p class="text-success fw-bold">
+                            <i class="fas fa-money-bill me-2"></i>
+                            رسوم الكشف: @doctor.ConsultationFee جنيه
+                        </p>
+
+                        @if (doctor.DoctorClinics?.Any() == true)
+                        {
+                            <p class="text-muted small">
+                                <i class="fas fa-clinic-medical me-1"></i>
+                                @string.Join(" - ", doctor.DoctorClinics.Select(dc => dc.Clinic?.Name))
+                            </p>
+                        }
+
+                        <a asp-controller="Home" asp-action="DoctorDetails" asp-route-id="@doctor.Id"
+                           class="btn btn-primary mt-2">
+                            <i class="fas fa-info-circle me-1"></i>التفاصيل
+                        </a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

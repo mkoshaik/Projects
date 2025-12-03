@@ -1,0 +1,125 @@
+﻿@using HospitalSystem.Models
+
+@{
+    ViewData["Title"] = "الصفحة الرئيسية";
+}
+
+<!-- Hero Section -->
+<section class="hero-section text-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold mb-4">
+            <i class="fas fa-heartbeat me-2"></i>
+            مرحباً بكم في مستشفى الرحمة
+        </h1>
+        <p class="lead mb-4">نقدم لكم أفضل خدمات الرعاية الصحية مع نخبة من الأطباء المتخصصين</p>
+        <a asp-controller="Patients" asp-action="Register" class="btn btn-light btn-lg px-5">
+            <i class="fas fa-user-plus me-2"></i>سجل الآن
+        </a>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <div class="row text-center">
+            <div class="col-md-3 mb-3">
+                <div class="card-custom card p-4">
+                    <i class="fas fa-user-md fa-3x text-primary mb-3"></i>
+                    <h2 class="fw-bold">@ViewBag.DoctorsCount</h2>
+                    <p class="text-muted">طبيب متخصص</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card-custom card p-4">
+                    <i class="fas fa-users fa-3x text-success mb-3"></i>
+                    <h2 class="fw-bold">@ViewBag.PatientsCount</h2>
+                    <p class="text-muted">مريض مسجل</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card-custom card p-4">
+                    <i class="fas fa-clinic-medical fa-3x text-warning mb-3"></i>
+                    <h2 class="fw-bold">@ViewBag.ClinicsCount</h2>
+                    <p class="text-muted">عيادة متخصصة</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3">
+                <div class="card-custom card p-4">
+                    <i class="fas fa-calendar-check fa-3x text-info mb-3"></i>
+                    <h2 class="fw-bold">@ViewBag.TodayAppointments</h2>
+                    <p class="text-muted">موعد اليوم</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Doctors -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">
+            <i class="fas fa-star text-warning me-2"></i>
+            أطباؤنا المتميزون
+        </h2>
+        <div class="row">
+            @if (ViewBag.FeaturedDoctors is List<Doctor> featuredDoctors && featuredDoctors != null)
+            {
+                foreach (var doctor in featuredDoctors)
+                {
+                    <div class="col-md-3 mb-4">
+                        <div class="card card-custom h-100">
+                            <div class="card-body text-center">
+                                <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3"
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-user-md fa-2x"></i>
+                                </div>
+                                <h5 class="card-title">@doctor.Name</h5>
+                                <p class="text-muted">@doctor.Specialization</p>
+                                <p class="text-primary fw-bold">@doctor.ConsultationFee جنيه</p>
+                                <a asp-controller="Home" asp-action="DoctorDetails" asp-route-id="@doctor.Id"
+                                   class="btn btn-outline-primary btn-sm">
+                                    عرض التفاصيل
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+        </div>
+        <div class="text-center mt-4">
+            <a asp-controller="Home" asp-action="Doctors" class="btn btn-primary-custom">
+                <i class="fas fa-arrow-left me-2"></i>عرض جميع الأطباء
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">خدماتنا</h2>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card card-custom h-100 p-4 text-center">
+                    <i class="fas fa-stethoscope fa-3x text-primary mb-3"></i>
+                    <h5>الكشف الطبي</h5>
+                    <p class="text-muted">فحص طبي شامل مع أفضل الأطباء</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card card-custom h-100 p-4 text-center">
+                    <i class="fas fa-flask fa-3x text-success mb-3"></i>
+                    <h5>التحاليل الطبية</h5>
+                    <p class="text-muted">معمل متكامل لجميع التحاليل</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card card-custom h-100 p-4 text-center">
+                    <i class="fas fa-x-ray fa-3x text-warning mb-3"></i>
+                    <h5>الأشعة</h5>
+                    <p class="text-muted">أحدث أجهزة الأشعة والتصوير</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

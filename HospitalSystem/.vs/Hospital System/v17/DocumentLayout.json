@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CLS ASP DOT NET\\Hospital System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\doctors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\doctors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\doctorclinics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\doctorclinics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\areas\\admin\\views\\dashboard\\_viewstartcshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\areas\\admin\\views\\dashboard\\_viewstartcshtml.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\home\\clinics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\home\\clinics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\controllers\\clinicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\controllers\\clinicscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\patients\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\patients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\patients\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\clinics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\clinics\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\views\\appointments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\views\\appointments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:csharp Hospital System\\Models\\Appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\data\\hospitaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\data\\hospitaldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Clinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:csharp Hospital System\\Models\\Clinic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:csharp Hospital System\\Models\\Staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|d:\\cls asp dot net\\hospital system\\hospital system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3455D521-04AD-4450-A28B-E9C4BEE48402}|Hospital System\\Hospital System.csproj|solutionrelative:hospital system\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CLS ASP DOT NET\\Hospital System\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "Hospital System\\Controllers\\DoctorController.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "Hospital System\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwBkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T02:54:46.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClinicsController.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Controllers\\ClinicsController.cs",
+              "RelativeDocumentMoniker": "Hospital System\\Controllers\\ClinicsController.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Controllers\\ClinicsController.cs",
+              "RelativeToolTip": "Hospital System\\Controllers\\ClinicsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T02:36:24.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Patients\\Create.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Patients\\Create.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Patients\\Create.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Patients\\Create.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:34:30.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Patients\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Patients\\Index.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Patients\\Index.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Patients\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:25:30.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Clinics.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Home\\Clinics.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Home\\Clinics.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Home\\Clinics.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Home\\Clinics.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:24:55.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Hospital System\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:21:54.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Doctors\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Doctors\\Index.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Doctors\\Index.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Doctors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:24:01.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewStartcshtml.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Areas\\Admin\\Views\\Dashboard\\_ViewStartcshtml.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Areas\\Admin\\Views\\Dashboard\\_ViewStartcshtml.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Areas\\Admin\\Views\\Dashboard\\_ViewStartcshtml.cshtml",
+              "RelativeToolTip": "Hospital System\\Areas\\Admin\\Views\\Dashboard\\_ViewStartcshtml.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:41:22.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\DoctorClinics\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\DoctorClinics\\Index.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\DoctorClinics\\Index.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\DoctorClinics\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:24:42.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:47:21.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Clinics\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Clinics\\Index.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Clinics\\Index.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Clinics\\Index.cshtml",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAAADkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:23:30.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Appointments\\Index.cshtml",
+              "RelativeDocumentMoniker": "Hospital System\\Views\\Appointments\\Index.cshtml",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Views\\Appointments\\Index.cshtml",
+              "RelativeToolTip": "Hospital System\\Views\\Appointments\\Index.cshtml",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-24T02:23:04.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Appointment.cs",
+              "RelativeDocumentMoniker": "csharp Hospital System\\Models\\Appointment.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Appointment.cs",
+              "RelativeToolTip": "csharp Hospital System\\Models\\Appointment.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:07:08.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Clinic.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Clinic.cs",
+              "RelativeDocumentMoniker": "csharp Hospital System\\Models\\Clinic.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Clinic.cs",
+              "RelativeToolTip": "csharp Hospital System\\Models\\Clinic.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:06:54.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Staff.cs",
+              "RelativeDocumentMoniker": "csharp Hospital System\\Models\\Staff.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\csharp Hospital System\\Models\\Staff.cs",
+              "RelativeToolTip": "csharp Hospital System\\Models\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:06:44.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HospitalDBContext.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Data\\HospitalDBContext.cs",
+              "RelativeDocumentMoniker": "Hospital System\\Data\\HospitalDBContext.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Data\\HospitalDBContext.cs",
+              "RelativeToolTip": "Hospital System\\Data\\HospitalDBContext.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:02:28.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\appsettings.json",
+              "RelativeDocumentMoniker": "Hospital System\\appsettings.json",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\appsettings.json",
+              "RelativeToolTip": "Hospital System\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T23:59:20.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T23:58:42.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Program.cs",
+              "RelativeDocumentMoniker": "Hospital System\\Program.cs",
+              "ToolTip": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Program.cs",
+              "RelativeToolTip": "Hospital System\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:26:36.815Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

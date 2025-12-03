@@ -1,0 +1,46 @@
+﻿@using HospitalSystem.Models
+@model IEnumerable<Clinic>
+@{
+    ViewData["Title"] = "العيادات";
+}
+
+<div class="container py-5">
+    <h2 class="text-center mb-5">
+        <i class="fas fa-clinic-medical text-primary me-2"></i>
+        عياداتنا المتخصصة
+    </h2>
+
+    <div class="row">
+        @foreach (var clinic in Model)
+        {
+            <div class="col-md-4 mb-4">
+                <div class="card card-custom h-100">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">
+                            <i class="fas fa-door-open me-2"></i>@clinic.Name
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <p><i class="fas fa-map-marker-alt text-muted me-2"></i>@clinic.Location</p>
+                        <p><i class="fas fa-door-closed text-muted me-2"></i>غرفة: @clinic.RoomNumber</p>
+
+                        @if (clinic.DoctorClinics?.Any() == true)
+                        {
+                            <h6 class="mt-3">الأطباء:</h6>
+                            <ul class="list-unstyled">
+                                @foreach (var dc in clinic.DoctorClinics)
+                                {
+                                    <li>
+                                        <i class="fas fa-user-md text-primary me-2"></i>
+                                        @dc.Doctor?.Name - @dc.Doctor?.Specialization
+                                    </li>
+                                }
+                            </ul>
+                        }
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+  
+</div>
