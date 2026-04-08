@@ -1,0 +1,1063 @@
+2026-03-27 16:19:55.022 +02:00 [INF] User profile is available. Using 'C:\Users\mkosh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-27 16:19:55.126 +02:00 [INF] Now listening on: http://localhost:5205
+2026-03-27 16:19:55.176 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 16:19:55.178 +02:00 [INF] Hosting environment: Development
+2026-03-27 16:19:55.181 +02:00 [INF] Content root path: D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI
+2026-03-27 16:19:55.841 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/ - null null
+2026-03-27 16:19:55.994 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:19:56.027 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:19:56.074 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:19:56.185 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:19:56.188 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:19:56.192 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:19:56.199 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:19:56.202 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:19:57.222 +02:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:19:57.328 +02:00 [INF] Time For filtered Persons from database completed in 1125.8 ms
+2026-03-27 16:19:57.350 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:19:57.357 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:19:57.388 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:19:57.401 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:19:57.555 +02:00 [INF] Executed ViewResult - view Index executed in 159.1406ms.
+2026-03-27 16:19:57.561 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 1482.19ms
+2026-03-27 16:19:57.566 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:19:57.570 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:19:57 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:19:57.576 +02:00 [INF] HTTP GET / responded 200 in 1587.9430 ms
+2026-03-27 16:19:57.601 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/ - 200 null text/html; charset=utf-8 1762.7561ms
+2026-03-27 16:19:57.624 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:19:57.633 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 10.0412ms
+2026-03-27 16:19:57.730 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:19:57.803 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 73.363ms
+2026-03-27 16:20:00.336 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Account/Register - null null
+2026-03-27 16:20:00.345 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Register
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:20:00.350 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2026-03-27 16:20:00.355 +02:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-27 16:20:00.370 +02:00 [INF] Executing ViewResult, running view Register.
+2026-03-27 16:20:00.437 +02:00 [INF] Executed ViewResult - view Register executed in 69.6764ms.
+2026-03-27 16:20:00.441 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 82.674ms
+2026-03-27 16:20:00.444 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2026-03-27 16:20:00.449 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:20:00 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+X-Frame-Options: [Redacted]
+2026-03-27 16:20:00.452 +02:00 [INF] HTTP GET /Account/Register responded 200 in 106.9777 ms
+2026-03-27 16:20:00.457 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Account/Register - 200 null text/html; charset=utf-8 121.4472ms
+2026-03-27 16:20:00.490 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:20:00.499 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.6887ms
+2026-03-27 16:20:00.512 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:20:00.526 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.5548ms
+2026-03-27 16:20:43.395 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5205/Account/Register - application/x-www-form-urlencoded 307
+2026-03-27 16:20:43.404 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: POST
+Scheme: http
+PathBase: 
+Path: /Account/Register
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Content-Type: application/x-www-form-urlencoded
+Cookie: [Redacted]
+Origin: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+Content-Length: 307
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:20:43.410 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2026-03-27 16:20:43.422 +02:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(ContactsManager.Core.DTO.RegisterDTO) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-27 16:20:44.049 +02:00 [INF] Executed DbCommand (12ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-27 16:20:44.191 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTimeOffset), @p7='?' (Size = 256), @p8='?' (Size = 256), @p9='?' (Size = 4000), @p10='?' (Size = 4000), @p11='?' (Size = 4000), @p12='?' (DbType = Boolean), @p13='?' (Size = 4000), @p14='?' (DbType = Boolean), @p15='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PersonName], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15);
+2026-03-27 16:20:44.227 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2026-03-27 16:20:44.252 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-03-27 16:20:44.262 +02:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-03-27 16:20:44.268 +02:00 [INF] Executing RedirectResult, redirecting to /Persons/Index.
+2026-03-27 16:20:44.271 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 844.556ms
+2026-03-27 16:20:44.273 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2026-03-27 16:20:44.276 +02:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /Persons/Index
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+My-Custom-Global-Key: [Redacted]
+2026-03-27 16:20:44.278 +02:00 [INF] HTTP POST /Account/Register responded 302 in 873.8051 ms
+2026-03-27 16:20:44.283 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5205/Account/Register - 302 0 null 888.1249ms
+2026-03-27 16:20:44.289 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:20:44.296 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+2026-03-27 16:20:44.306 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:20:44.313 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:20:44.319 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:20:44.321 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:20:44.323 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:20:44.325 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:20:44.327 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:20:44.382 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:20:44.388 +02:00 [INF] Time For filtered Persons from database completed in 61.2 ms
+2026-03-27 16:20:44.391 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:20:44.393 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:20:44.395 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:20:44.398 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:20:44.402 +02:00 [INF] Executed ViewResult - view Index executed in 4.5057ms.
+2026-03-27 16:20:44.406 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 88.495ms
+2026-03-27 16:20:44.409 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:20:44.411 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:20:43 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:20:44.414 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 117.9577 ms
+2026-03-27 16:20:44.419 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 129.5445ms
+2026-03-27 16:20:44.465 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:20:44.468 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:20:44.478 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 9.2933ms
+2026-03-27 16:20:44.487 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.6414ms
+2026-03-27 16:23:28.103 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:23:28.116 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:23:28.120 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:23:28.123 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:23:28.134 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:23:28.137 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:23:28.140 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:23:28.142 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:23:28.144 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:23:28.149 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:23:28.156 +02:00 [INF] Time For filtered Persons from database completed in 11.2 ms
+2026-03-27 16:23:28.160 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:23:28.162 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:23:28.164 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:23:28.167 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:23:28.173 +02:00 [INF] Executed ViewResult - view Index executed in 5.994ms.
+2026-03-27 16:23:28.178 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 50.2981ms
+2026-03-27 16:23:28.182 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:23:28.184 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:23:28 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:23:28.186 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 70.6859 ms
+2026-03-27 16:23:28.192 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 88.0281ms
+2026-03-27 16:23:28.240 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:23:28.241 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:23:28.247 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 6.7095ms
+2026-03-27 16:23:28.257 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 16.3406ms
+2026-03-27 16:23:34.012 +02:00 [INF] Application is shutting down...
+2026-03-27 16:23:42.452 +02:00 [INF] User profile is available. Using 'C:\Users\mkosh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-27 16:23:42.572 +02:00 [INF] Now listening on: http://localhost:5205
+2026-03-27 16:23:42.626 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 16:23:42.629 +02:00 [INF] Hosting environment: Development
+2026-03-27 16:23:42.630 +02:00 [INF] Content root path: D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI
+2026-03-27 16:23:43.091 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:23:43.126 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:23:43.239 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:23:43.261 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:23:43.273 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:23:43.276 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:23:43.278 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:23:43.283 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:23:43.287 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:23:44.078 +02:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:23:44.150 +02:00 [INF] Time For filtered Persons from database completed in 863.4 ms
+2026-03-27 16:23:44.164 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:23:44.169 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:23:44.192 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:23:44.201 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:23:44.322 +02:00 [INF] Executed ViewResult - view Index executed in 122.7881ms.
+2026-03-27 16:23:44.327 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 1061.6384ms
+2026-03-27 16:23:44.331 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:23:44.335 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:23:43 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:23:44.339 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 1215.5882 ms
+2026-03-27 16:23:44.354 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 1264.1688ms
+2026-03-27 16:23:44.363 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:23:44.364 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:23:44.379 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 14.5881ms
+2026-03-27 16:23:44.408 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 44.4682ms
+2026-03-27 16:23:50.460 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:23:50.472 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:23:50.481 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:23:50.485 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:23:50.505 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:23:50.507 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:23:50.510 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:23:50.512 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:23:50.514 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:23:50.535 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:23:50.542 +02:00 [INF] Time For filtered Persons from database completed in 28.1 ms
+2026-03-27 16:23:50.546 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:23:50.548 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:23:50.550 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:23:50.554 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:23:50.560 +02:00 [INF] Executed ViewResult - view Index executed in 6.5464ms.
+2026-03-27 16:23:50.564 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 73.8277ms
+2026-03-27 16:23:50.568 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:23:50.571 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:23:49 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:23:50.573 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 101.4354 ms
+2026-03-27 16:23:50.578 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 118.083ms
+2026-03-27 16:23:50.595 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:23:50.600 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:23:50.610 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 10.4631ms
+2026-03-27 16:23:50.623 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.8042ms
+2026-03-27 16:28:32.725 +02:00 [INF] Application is shutting down...
+2026-03-27 16:28:47.307 +02:00 [INF] User profile is available. Using 'C:\Users\mkosh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-27 16:28:47.408 +02:00 [INF] Now listening on: http://localhost:5205
+2026-03-27 16:28:47.456 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-27 16:28:47.459 +02:00 [INF] Hosting environment: Development
+2026-03-27 16:28:47.460 +02:00 [INF] Content root path: D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI
+2026-03-27 16:28:47.557 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:28:47.592 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:28:47.716 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:47.739 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:28:47.751 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:47.754 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:47.756 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:28:47.761 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:28:47.766 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:28:48.544 +02:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:28:48.621 +02:00 [INF] Time For filtered Persons from database completed in 857.0 ms
+2026-03-27 16:28:48.636 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:28:48.641 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:48.664 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:48.715 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:28:48.843 +02:00 [INF] Executed ViewResult - view Index executed in 171.9354ms.
+2026-03-27 16:28:48.849 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 1105.6305ms
+2026-03-27 16:28:48.853 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:48.857 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:28:48 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:28:48.861 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 1271.7816 ms
+2026-03-27 16:28:48.887 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 1332.0811ms
+2026-03-27 16:28:48.900 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:28:48.908 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 9.8213ms
+2026-03-27 16:28:48.986 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:28:49.020 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.5676ms
+2026-03-27 16:28:52.429 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:28:52.437 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:28:52.445 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:52.450 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:28:52.457 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:52.459 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:52.462 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:28:52.466 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:28:52.468 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:28:52.502 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:28:52.508 +02:00 [INF] Time For filtered Persons from database completed in 40.5 ms
+2026-03-27 16:28:52.512 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:28:52.515 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:52.517 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:52.519 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:28:52.525 +02:00 [INF] Executed ViewResult - view Index executed in 5.7607ms.
+2026-03-27 16:28:52.529 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 75.0663ms
+2026-03-27 16:28:52.534 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:52.537 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:28:52 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:28:52.538 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 101.6730 ms
+2026-03-27 16:28:52.543 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 114.6351ms
+2026-03-27 16:28:52.570 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:28:52.574 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:28:52.588 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 13.7419ms
+2026-03-27 16:28:52.598 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 27.7726ms
+2026-03-27 16:28:54.676 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:28:54.685 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:28:54.704 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:54.707 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:28:54.717 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:54.720 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:54.723 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:28:54.725 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:28:54.726 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:28:54.782 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:28:54.789 +02:00 [INF] Time For filtered Persons from database completed in 62.3 ms
+2026-03-27 16:28:54.792 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:28:54.794 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:54.797 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:54.800 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:28:54.805 +02:00 [INF] Executed ViewResult - view Index executed in 5.1879ms.
+2026-03-27 16:28:54.809 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 96.7247ms
+2026-03-27 16:28:54.813 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:54.817 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:28:54 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:28:54.819 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 134.1313 ms
+2026-03-27 16:28:54.824 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 147.7216ms
+2026-03-27 16:28:54.848 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:28:54.852 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:28:54.864 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 12.6221ms
+2026-03-27 16:28:54.866 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 17.2387ms
+2026-03-27 16:28:56.480 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:28:56.488 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:28:56.491 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:56.493 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:28:56.498 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:56.501 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:28:56.503 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:28:56.505 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:28:56.506 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:28:56.510 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:28:56.517 +02:00 [INF] Time For filtered Persons from database completed in 10.4 ms
+2026-03-27 16:28:56.520 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:28:56.522 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:56.525 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:28:56.528 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:28:56.533 +02:00 [INF] Executed ViewResult - view Index executed in 5.0717ms.
+2026-03-27 16:28:56.537 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 38.6117ms
+2026-03-27 16:28:56.540 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:28:56.543 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:28:56 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:28:56.546 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 57.8592 ms
+2026-03-27 16:28:56.552 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 71.6296ms
+2026-03-27 16:28:56.572 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:28:56.574 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:28:56.584 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 11.1466ms
+2026-03-27 16:28:56.584 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 10.3011ms
+2026-03-27 16:33:55.828 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-03-27 16:33:55.835 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /.well-known/appspecific/com.chrome.devtools.json
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Cookie: [Redacted]
+Pragma: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:33:55.839 +02:00 [INF] Response:
+StatusCode: 404
+2026-03-27 16:33:55.841 +02:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 6.0924 ms
+2026-03-27 16:33:55.845 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 16.7018ms
+2026-03-27 16:33:55.854 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-03-27 16:34:08.613 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:34:08.624 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:34:08.628 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:34:08.631 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:34:08.636 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:34:08.639 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:34:08.641 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:34:08.643 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:34:08.645 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:34:08.648 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:34:08.653 +02:00 [INF] Time For filtered Persons from database completed in 7.7 ms
+2026-03-27 16:34:08.656 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:34:08.658 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:34:08.660 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:34:08.663 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:34:08.668 +02:00 [INF] Executed ViewResult - view Index executed in 5.6577ms.
+2026-03-27 16:34:08.672 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 36.4119ms
+2026-03-27 16:34:08.676 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:34:08.678 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:34:08 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:34:08.680 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 56.8801 ms
+2026-03-27 16:34:08.685 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 72.0748ms
+2026-03-27 16:34:08.745 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/StyleSheet.css - null null
+2026-03-27 16:34:08.752 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+Accept: text/css,*/*;q=0.1
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:34:08.752 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-03-27 16:34:08.761 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:34:08.763 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /.well-known/appspecific/com.chrome.devtools.json
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:34:08.769 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.5237ms
+2026-03-27 16:34:08.775 +02:00 [INF] Response:
+StatusCode: 404
+2026-03-27 16:34:08.782 +02:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 18.8328 ms
+2026-03-27 16:34:08.786 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 34.1215ms
+2026-03-27 16:34:08.794 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-03-27 16:34:08.852 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:34:08.865 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 12.9037ms
+2026-03-27 16:34:08.882 +02:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2026-03-27 16:34:08.885 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Fri, 27 Mar 2026 14:34:08 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 11 Mar 2026 08:51:15 GMT
+Content-Length: 10279
+2026-03-27 16:34:08.887 +02:00 [INF] HTTP GET /StyleSheet.css responded 200 in 135.0998 ms
+2026-03-27 16:34:08.891 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/StyleSheet.css - 200 10279 text/css 146.2681ms
+2026-03-27 16:34:09.406 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/favicon.ico - null null
+2026-03-27 16:34:09.414 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /favicon.ico
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:34:09.446 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\favicon.ico'
+2026-03-27 16:34:09.450 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: image/x-icon
+Date: Fri, 27 Mar 2026 14:34:09 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Tue, 24 Mar 2026 03:19:36 GMT
+Content-Length: 5430
+2026-03-27 16:34:09.452 +02:00 [INF] HTTP GET /favicon.ico responded 200 in 38.4145 ms
+2026-03-27 16:34:09.457 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/favicon.ico - 200 5430 image/x-icon 50.9871ms
+2026-03-27 16:37:01.104 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Persons/Index - null null
+2026-03-27 16:37:01.116 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Persons/Index
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:37:01.118 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:37:01.128 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-27 16:37:01.133 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:37:01.136 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-27 16:37:01.138 +02:00 [INF] we reached the index action method of personsController
+2026-03-27 16:37:01.139 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-27 16:37:01.140 +02:00 [INF] Get all persons with perosons repository
+2026-03-27 16:37:01.143 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-27 16:37:01.149 +02:00 [INF] Time For filtered Persons from database completed in 8.7 ms
+2026-03-27 16:37:01.152 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-27 16:37:01.154 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:37:01.156 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-27 16:37:01.158 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-27 16:37:01.191 +02:00 [INF] Executed ViewResult - view Index executed in 33.865ms.
+2026-03-27 16:37:01.195 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 62.4658ms
+2026-03-27 16:37:01.198 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-27 16:37:01.200 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:37:00 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-27 16:37:01.202 +02:00 [INF] HTTP GET /Persons/Index responded 200 in 86.2933 ms
+2026-03-27 16:37:01.206 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Persons/Index - 200 null text/html; charset=utf-8 101.8411ms
+2026-03-27 16:37:01.262 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/StyleSheet.css - null null
+2026-03-27 16:37:01.268 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+Accept: text/css,*/*;q=0.1
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:37:01.271 +02:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2026-03-27 16:37:01.271 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:37:01.274 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Fri, 27 Mar 2026 14:37:00 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 11 Mar 2026 08:51:15 GMT
+Content-Length: 10279
+2026-03-27 16:37:01.279 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.2856ms
+2026-03-27 16:37:01.281 +02:00 [INF] HTTP GET /StyleSheet.css responded 200 in 13.0560 ms
+2026-03-27 16:37:01.291 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/StyleSheet.css - 200 10279 text/css 29.3159ms
+2026-03-27 16:37:01.301 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-03-27 16:37:01.306 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /.well-known/appspecific/com.chrome.devtools.json
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:37:01.310 +02:00 [INF] Response:
+StatusCode: 404
+2026-03-27 16:37:01.312 +02:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 5.7583 ms
+2026-03-27 16:37:01.316 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 15.182ms
+2026-03-27 16:37:01.322 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-03-27 16:37:01.398 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:37:01.409 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 10.8946ms
+2026-03-27 16:37:02.334 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/favicon.ico - null null
+2026-03-27 16:37:02.341 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /favicon.ico
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:37:02.345 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\favicon.ico'
+2026-03-27 16:37:02.348 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: image/x-icon
+Date: Fri, 27 Mar 2026 14:37:01 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Tue, 24 Mar 2026 03:19:36 GMT
+Content-Length: 5430
+2026-03-27 16:37:02.350 +02:00 [INF] HTTP GET /favicon.ico responded 200 in 9.0035 ms
+2026-03-27 16:37:02.355 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/favicon.ico - 200 5430 image/x-icon 20.1959ms
+2026-03-27 16:38:42.606 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Account/Login - null null
+2026-03-27 16:38:42.618 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Pragma: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:38:42.621 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-27 16:38:42.628 +02:00 [INF] Route matched with {action = "Login", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-27 16:38:42.636 +02:00 [INF] Executing ViewResult, running view Login.
+2026-03-27 16:38:42.686 +02:00 [INF] Executed ViewResult - view Login executed in 51.1674ms.
+2026-03-27 16:38:42.689 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 56.5677ms
+2026-03-27 16:38:42.693 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-27 16:38:42.696 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Fri, 27 Mar 2026 14:38:41 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+X-Frame-Options: [Redacted]
+2026-03-27 16:38:42.699 +02:00 [INF] HTTP GET /Account/Login responded 200 in 80.4719 ms
+2026-03-27 16:38:42.703 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Account/Login - 200 null text/html; charset=utf-8 96.8909ms
+2026-03-27 16:38:42.756 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/StyleSheet.css - null null
+2026-03-27 16:38:42.759 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - null null
+2026-03-27 16:38:42.765 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+Accept: text/css,*/*;q=0.1
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Cookie: [Redacted]
+Pragma: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:38:42.769 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-27 16:38:42.771 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /.well-known/appspecific/com.chrome.devtools.json
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: no-cache
+Cookie: [Redacted]
+Pragma: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-27 16:38:42.774 +02:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2026-03-27 16:38:42.777 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.3693ms
+2026-03-27 16:38:42.779 +02:00 [INF] Response:
+StatusCode: 404
+2026-03-27 16:38:42.782 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Fri, 27 Mar 2026 14:38:42 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 11 Mar 2026 08:51:15 GMT
+Content-Length: 10279
+2026-03-27 16:38:42.789 +02:00 [INF] HTTP GET /.well-known/appspecific/com.chrome.devtools.json responded 404 in 18.4643 ms
+2026-03-27 16:38:42.791 +02:00 [INF] HTTP GET /StyleSheet.css responded 200 in 25.7583 ms
+2026-03-27 16:38:42.795 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json - 404 0 null 35.7784ms
+2026-03-27 16:38:42.799 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/StyleSheet.css - 200 10279 text/css 42.504ms
+2026-03-27 16:38:42.806 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5205/.well-known/appspecific/com.chrome.devtools.json, Response status code: 404
+2026-03-27 16:38:42.870 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-27 16:38:42.883 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 13.0235ms

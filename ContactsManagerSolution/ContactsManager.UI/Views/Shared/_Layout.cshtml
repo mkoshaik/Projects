@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link href="~/StyleSheet.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <div class="container">
+        <div class="page-content">
+            <div class="margin-bottom">
+                <div class="flex" id="top-bar-div">
+                    <div class="flex-1" id="app-title-div">
+                        <h1 class="app-title">
+                            <i class="fa-solid fa-people-simple"></i>
+                            Contact Manager
+                        </h1>
+                    </div>
+                    <div class="flex-1 pr" id="search-box-div">
+                        <div class="navbar account-links">
+                            <ul>
+                                @if (User.Identity.IsAuthenticated)
+                                {
+                                    <li>
+                                        @User.Identity?.Name
+                                    </li>
+                                    @if(User.IsInRole("Admin"))
+                                    {
+                                        <li>
+                                            <a asp-action="Index" asp-area="Admin" asp-controller="Home">Admin</a>
+                                        </li>
+                                    }
+                                    <li>
+                                        <a asp-action="Logout" asp-controller="Account">Logout</a>
+                                    </li>
+                                }
+                                else
+                                {
+                                    <li>
+                                        <a class="@(ViewBag.CurrentUrl == "~/Account/Register" ? "nav-active" : "")"
+                                           asp-action="Register" asp-controller="Account">Register</a>
+                                    </li>
+                                    <li>
+                                        <a class="@(ViewBag.CurrentUrl == "~/Account/Login" ? "nav-active" : "")"
+                                           asp-action="Login" asp-controller="Account">Login</a>
+                                    </li>
+                                }
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="navbar mb">
+                <ul>
+                    @if (ViewBag.CurrentUrl == "~/Persons/Index")
+                    {
+                        <a class="nav-active" asp-action="Index" asp-controller="Persons">Persons</a>
+                    }
+                    else
+                    {
+                        <li>
+                            <a asp-action="Index" asp-controller="Persons">Persons</a>
+                        </li>
+                    }
+                    @if (ViewBag.CurrentUrl == "~/Countries/UploadFromExcel")
+                    {
+                        <li>
+                            <a class="nav-active" asp-controller="Countries" asp-action="UploadFromExcel">Upload</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li>
+                            <a asp-controller="Countries" asp-action="UploadFromExcel">Upload</a>
+                        </li>
+                    }
+                </ul>
+            </div>
+            <div class="body">
+                @RenderBody()
+            </div>
+        </div>
+    </div>
+
+    @RenderSection("scripts", required: false)
+</body>
+</html>

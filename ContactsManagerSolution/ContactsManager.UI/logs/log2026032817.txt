@@ -1,0 +1,233 @@
+2026-03-28 17:05:32.783 +02:00 [INF] User profile is available. Using 'C:\Users\mkosh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-28 17:05:32.918 +02:00 [INF] Now listening on: http://localhost:5205
+2026-03-28 17:05:32.970 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-28 17:05:32.973 +02:00 [INF] Hosting environment: Development
+2026-03-28 17:05:32.975 +02:00 [INF] Content root path: D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI
+2026-03-28 17:05:33.718 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/ - null null
+2026-03-28 17:05:33.880 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-28 17:05:33.946 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-28 17:05:33.962 +02:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-28 17:05:33.966 +02:00 [INF] Response:
+StatusCode: 302
+Location: http://localhost:5205/Account/Login?ReturnUrl=%2F
+2026-03-28 17:05:33.970 +02:00 [INF] HTTP GET / responded 302 in 100.4356 ms
+2026-03-28 17:05:34.000 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/ - 302 0 null 286.0681ms
+2026-03-28 17:05:34.017 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Account/Login?ReturnUrl=%2F - null null
+2026-03-28 17:05:34.032 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Login
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Upgrade-Insecure-Requests: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+2026-03-28 17:05:34.045 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-28 17:05:34.104 +02:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-28 17:05:35.029 +02:00 [INF] Executing ViewResult, running view Login.
+2026-03-28 17:05:35.278 +02:00 [INF] Executed ViewResult - view Login executed in 251.7162ms.
+2026-03-28 17:05:35.284 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 1173.3064ms
+2026-03-28 17:05:35.289 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-28 17:05:35.292 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sat, 28 Mar 2026 15:05:34 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+X-Frame-Options: [Redacted]
+2026-03-28 17:05:35.294 +02:00 [INF] HTTP GET /Account/Login responded 200 in 1263.6868 ms
+2026-03-28 17:05:35.339 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 1323.163ms
+2026-03-28 17:05:35.353 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/StyleSheet.css - null null
+2026-03-28 17:05:35.360 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+Accept: text/css,*/*;q=0.1
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-28 17:05:35.360 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-28 17:05:35.369 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 9.4326ms
+2026-03-28 17:05:35.413 +02:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2026-03-28 17:05:35.418 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Sat, 28 Mar 2026 15:05:34 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 11 Mar 2026 08:51:15 GMT
+Content-Length: 10279
+2026-03-28 17:05:35.420 +02:00 [INF] HTTP GET /StyleSheet.css responded 200 in 60.8529 ms
+2026-03-28 17:05:35.427 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/StyleSheet.css - 200 10279 text/css 73.6435ms
+2026-03-28 17:05:35.460 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-28 17:05:35.545 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 85.4126ms
+2026-03-28 17:05:45.172 +02:00 [INF] Request starting HTTP/1.1 POST http://localhost:5205/Account/Login?ReturnUrl=%2F - application/x-www-form-urlencoded 234
+2026-03-28 17:05:45.182 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: POST
+Scheme: http
+PathBase: 
+Path: /Account/Login
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Content-Type: application/x-www-form-urlencoded
+Cookie: [Redacted]
+Origin: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+Content-Length: 234
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-28 17:05:45.191 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-28 17:05:45.208 +02:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(ContactsManager.Core.DTO.LoginDTO, System.String) on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-28 17:05:46.695 +02:00 [INF] Executed DbCommand (25ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+2026-03-28 17:05:46.934 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_Id_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a].[Id], [a].[ClaimType], [a].[ClaimValue], [a].[UserId]
+FROM [AspNetUserClaims] AS [a]
+WHERE [a].[UserId] = @__user_Id_0
+2026-03-28 17:05:46.971 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+2026-03-28 17:05:46.980 +02:00 [INF] AuthenticationScheme: Identity.Application signed in.
+2026-03-28 17:05:46.995 +02:00 [INF] Executed DbCommand (3ms) [Parameters=[@__normalizedEmail_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PersonName], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedEmail] = @__normalizedEmail_0
+2026-03-28 17:05:47.012 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__normalizedRoleName_0='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(2) [a].[Id], [a].[ConcurrencyStamp], [a].[Name], [a].[NormalizedName]
+FROM [AspNetRoles] AS [a]
+WHERE [a].[NormalizedName] = @__normalizedRoleName_0
+2026-03-28 17:05:47.022 +02:00 [INF] Executing LocalRedirectResult, redirecting to /.
+2026-03-28 17:05:47.026 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 1813.1474ms
+2026-03-28 17:05:47.029 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-28 17:05:47.032 +02:00 [INF] Response:
+StatusCode: 302
+Cache-Control: [Redacted]
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Location: /
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+My-Custom-Global-Key: [Redacted]
+2026-03-28 17:05:47.034 +02:00 [INF] HTTP POST /Account/Login responded 302 in 1852.4618 ms
+2026-03-28 17:05:47.043 +02:00 [INF] Request finished HTTP/1.1 POST http://localhost:5205/Account/Login?ReturnUrl=%2F - 302 0 null 1871.1647ms
+2026-03-28 17:05:47.051 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/ - null null
+2026-03-28 17:05:47.058 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cache-Control: max-age=0
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+2026-03-28 17:05:47.069 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-28 17:05:47.077 +02:00 [INF] Route matched with {action = "Index", controller = "Persons", area = ""}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-28 17:05:47.084 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-28 17:05:47.087 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-28 17:05:47.090 +02:00 [INF] we reached the index action method of personsController
+2026-03-28 17:05:47.094 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-28 17:05:47.097 +02:00 [INF] Get all persons with perosons repository
+2026-03-28 17:05:47.180 +02:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-28 17:05:47.222 +02:00 [INF] Time For filtered Persons from database completed in 124.9 ms
+2026-03-28 17:05:47.233 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-28 17:05:47.236 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-28 17:05:47.240 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-28 17:05:47.243 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-28 17:05:47.300 +02:00 [INF] Executed ViewResult - view Index executed in 58.0528ms.
+2026-03-28 17:05:47.305 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 223.2442ms
+2026-03-28 17:05:47.308 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-28 17:05:47.311 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sat, 28 Mar 2026 15:05:47 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-28 17:05:47.313 +02:00 [INF] HTTP GET / responded 200 in 254.8082 ms
+2026-03-28 17:05:47.318 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/ - 200 null text/html; charset=utf-8 266.539ms
+2026-03-28 17:05:47.348 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-28 17:05:47.350 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-28 17:05:47.359 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 8.7199ms
+2026-03-28 17:05:47.366 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.4533ms

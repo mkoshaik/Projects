@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WGZMDganqVs=",
+  "dgSpecHash": "BvL4Ai+GonI=",
   "success": true,
-  "projectFilePath": "D:\\CLS ASP DOT NET\\Hospital System\\Hospital System\\Hospital System.csproj",
+  "projectFilePath": "D:\\projects\\HospitalSystem\\Hospital System\\Hospital System.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\mkosh\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\mkosh\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

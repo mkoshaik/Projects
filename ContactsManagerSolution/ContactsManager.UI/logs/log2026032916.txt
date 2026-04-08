@@ -1,0 +1,143 @@
+2026-03-29 16:37:26.354 +02:00 [INF] User profile is available. Using 'C:\Users\mkosh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-29 16:37:26.751 +02:00 [INF] Now listening on: https://localhost:5205
+2026-03-29 16:37:26.882 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-29 16:37:26.887 +02:00 [INF] Hosting environment: Development
+2026-03-29 16:37:26.891 +02:00 [INF] Content root path: D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI
+2026-03-29 16:37:28.139 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5205/ - null null
+2026-03-29 16:37:28.339 +02:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-user: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2026-03-29 16:37:28.416 +02:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-03-29 16:37:28.441 +02:00 [INF] AuthenticationScheme: Identity.Application was challenged.
+2026-03-29 16:37:28.447 +02:00 [INF] Response:
+StatusCode: 302
+Location: https://localhost:5205/Account/Login?ReturnUrl=%2F
+2026-03-29 16:37:28.456 +02:00 [INF] HTTP GET / responded 302 in 125.7762 ms
+2026-03-29 16:37:28.499 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5205/ - 302 0 null 365.6894ms
+2026-03-29 16:37:28.525 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5205/Account/Login?ReturnUrl=%2F - null null
+2026-03-29 16:37:28.553 +02:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /Account/Login
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Upgrade-Insecure-Requests: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-user: [Redacted]
+sec-fetch-dest: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+priority: [Redacted]
+2026-03-29 16:37:28.573 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-29 16:37:28.639 +02:00 [INF] Route matched with {action = "Login", controller = "Account", area = ""}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-29 16:37:30.058 +02:00 [INF] Executing ViewResult, running view Login.
+2026-03-29 16:37:30.694 +02:00 [INF] Executed ViewResult - view Login executed in 656.862ms.
+2026-03-29 16:37:30.711 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI) in 2057.5044ms
+2026-03-29 16:37:30.720 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Login (ContactsManager.UI)'
+2026-03-29 16:37:30.730 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Sun, 29 Mar 2026 14:37:30 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+My-Custom-Global-Key: [Redacted]
+X-Frame-Options: [Redacted]
+2026-03-29 16:37:30.738 +02:00 [INF] HTTP GET /Account/Login responded 200 in 2185.6001 ms
+2026-03-29 16:37:30.785 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5205/StyleSheet.css - null null
+2026-03-29 16:37:30.796 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-29 16:37:30.800 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5205/Account/Login?ReturnUrl=%2F - 200 null text/html; charset=utf-8 2275.1987ms
+2026-03-29 16:37:30.803 +02:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /StyleSheet.css
+Accept: text/css,*/*;q=0.1
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2026-03-29 16:37:30.828 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 31.5425ms
+2026-03-29 16:37:30.901 +02:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2026-03-29 16:37:30.910 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Sun, 29 Mar 2026 14:37:30 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 11 Mar 2026 08:51:15 GMT
+Content-Length: 10279
+2026-03-29 16:37:30.916 +02:00 [INF] HTTP GET /StyleSheet.css responded 200 in 112.6433 ms
+2026-03-29 16:37:30.927 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5205/StyleSheet.css - 200 10279 text/css 141.079ms
+2026-03-29 16:37:31.150 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5205/_vs/browserLink - null null
+2026-03-29 16:37:31.319 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 169.3497ms
+2026-03-29 16:37:31.848 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5205/favicon.ico - null null
+2026-03-29 16:37:31.865 +02:00 [INF] Request:
+Protocol: HTTP/2
+Method: GET
+Scheme: https
+PathBase: 
+Path: /favicon.ico
+Accept: image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-fetch-site: [Redacted]
+sec-fetch-mode: [Redacted]
+sec-fetch-dest: [Redacted]
+priority: [Redacted]
+2026-03-29 16:37:31.884 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\favicon.ico'
+2026-03-29 16:37:31.892 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: image/x-icon
+Date: Sun, 29 Mar 2026 14:37:31 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Tue, 24 Mar 2026 03:19:36 GMT
+Content-Length: 5430
+2026-03-29 16:37:31.897 +02:00 [INF] HTTP GET /favicon.ico responded 200 in 32.5076 ms
+2026-03-29 16:37:31.908 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5205/favicon.ico - 200 5430 image/x-icon 59.864ms

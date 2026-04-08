@@ -1,0 +1,21 @@
+﻿@if (ViewBag.currentSortBy == ViewBag.ColumnName && ViewBag.currentSortOrder == SortOrderOptions.ASC.ToString())
+{
+    <th>
+        <a href="~/persons/index?searchBy=@(ViewBag.currentSearchBy)&searchString=@(ViewBag.currentSearchString)&sortBy=@(ViewBag.ColumnName)&sortOrder=@(SortOrderOptions.DESC)">@(ViewBag.DisplayName)</a>
+
+    </th>
+}
+else if (ViewBag.currentSortBy == ViewBag.ColumnName && ViewBag.currentSortOrder == SortOrderOptions.DESC.ToString())
+{
+    <th>
+        <a href="~/persons/index?searchBy=@(ViewBag.currentSearchBy)&searchString=@(ViewBag.currentSearchString)&sortBy=@(ViewBag.ColumnName)&sortOrder=@(SortOrderOptions.ASC)">@(ViewBag.DisplayName)</a>
+         
+    </th>
+}
+else
+{
+    <th>
+        <a href="~/persons/index?searchBy=@(ViewBag.currentSearchBy)&searchString=@(ViewBag.currentSearchString)&sortBy=@(ViewBag.ColumnName)&sortOrder=@(SortOrderOptions.ASC)">@(ViewBag.DisplayName)</a>
+          
+    </th>
+}

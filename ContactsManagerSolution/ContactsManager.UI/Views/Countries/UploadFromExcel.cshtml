@@ -1,0 +1,38 @@
+﻿@{
+    ViewBag.Title = "Add Country";
+    ViewBag.CurrentUrl = "~/Countries/UploadFromExcel";
+
+}
+<!--breadcrumb starts-->
+<div style="display: flex; align-items: center; gap: 8px; ">
+    <div class="text-grey"> <span>Contacts</span> </div>
+    <i class=" fa-solid fa-caret-right"></i>
+    <div class="text-grey"> <span>Countries</span> </div>
+    <i class=" fa-solid fa-caret-right"></i>
+    <div class="text-grey"> <span>Upload</span> </div>
+</div>
+<!--breadcrumb ends-->
+
+<div class="form-container">
+    <h2 class="text-large">Upload Countries From Excel</h2>
+    <form asp-action="UploadFromExcel" asp-controller="Countries" method="post" enctype="multipart/form-data">
+        @*Excel File*@
+        <div class=" flex">
+              <div class="w-25">
+                  <label class="form-label pt">upload excel file</label>
+              </div>
+              <div class="flex-1">
+                  <input type="file" name="excelFile" class="form-input" />
+                  <div class="text-red">@ViewBag.ErrorMessage</div>
+                  <div class="text-green">@ViewBag.Message</div>
+              </div>
+        </div>
+
+        <div class="flex">
+            <div class="w-25"></div> 
+            <div class="flex-1">
+                <button type="submit" class="button button-blue-back"> upload </button>
+            </div>
+</div>
+    </form>
+</div>

@@ -1,0 +1,67 @@
+﻿@model PersonResponse
+@{
+    ViewBag.Title = "Delete Person";
+    ViewBag.CurrentUrl = "~/Persons/Delete";
+
+}
+<!--breadcrumb starts-->
+<div style="display: flex; align-items: center; gap: 8px; ">
+    <div class="text-grey"> <span>Contacts</span> </div>
+    <i class=" fa-solid fa-caret-right"></i>
+    <div class="text-grey"> <span>Persons</span> </div>
+    <i class=" fa-solid fa-caret-right"></i>
+    <div class="text-grey"> <span>Delete</span> </div>
+</div>
+<!--breadcrumb ends-->
+
+
+<div class="form-container">
+    <a href="~/persons/index">Back to persons list</a>
+    <h2 class="text-large">Delete Person</h2>
+    <h3>Are You Sure To Delete</h3>
+    <form asp-controller="Persons" asp-action="Delete" method="post">
+        <input type="hidden" asp-for="PersonID" />
+        @*PersonName*@
+        <div class="flex">
+            <div class="w-25">
+                <label class="form-label pt" asp-for="PersonName">Person Name</label>
+            </div>
+            <div class="flex-1">
+                <input asp-for="PersonName" class="form-input" disabled="disabled" />
+                <span asp-validation-for="PersonName" class="text-red"></span>
+            </div>
+        </div>
+        @*Email*@
+        <div class="flex">
+            <div class="w-25">
+                <label class="form-label pt" asp-for="Email">Email</label>
+            </div>
+            <div class="flex-1">
+                <input asp-for="Email" class="form-input" disabled="disabled"/>
+                <span asp-validation-for="Email" class="text-red"></span>
+
+            </div>
+        </div>
+      
+        @*submit*@
+        <div class="flex form-field">
+            <div class="w-25">
+            </div>
+            <div class="flex-1">
+                <button class="button button-red-back">Delete</button>
+                @if(ViewBag.Errors!=null)
+                {
+                    <div class="text-red ml">
+                        <ul>
+                        @foreach(var error in ViewBag.Errors)
+                        {
+                            <li class="ml">@error</li>
+
+                        }
+                        </ul>
+                    </div>
+                }
+            </div>
+        </div>
+    </form>
+</div>

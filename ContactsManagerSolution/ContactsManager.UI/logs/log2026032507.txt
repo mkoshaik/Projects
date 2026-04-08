@@ -1,0 +1,140 @@
+2026-03-25 07:15:27.514 +02:00 [INF] User profile is available. Using 'C:\Users\mkosh\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-03-25 07:15:27.640 +02:00 [INF] Now listening on: http://localhost:5205
+2026-03-25 07:15:27.696 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-25 07:15:27.698 +02:00 [INF] Hosting environment: Development
+2026-03-25 07:15:27.701 +02:00 [INF] Content root path: D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI
+2026-03-25 07:15:28.267 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/ - null null
+2026-03-25 07:15:28.390 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-25 07:15:28.412 +02:00 [INF] Executing endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-25 07:15:28.458 +02:00 [INF] Route matched with {action = "Index", controller = "Persons"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index(System.String, System.String, System.String, ServiceContracts.Enums.SortOrderOptions) on controller CRUDExample.Controllers.PersonsController (ContactsManager.UI).
+2026-03-25 07:15:28.586 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-25 07:15:28.588 +02:00 [INF] PersonsListActionFilter. OnActionExecuting
+2026-03-25 07:15:28.591 +02:00 [INF] we reached the index action method of personsController
+2026-03-25 07:15:28.598 +02:00 [INF] GetFilteredPerson of the PersonsService
+2026-03-25 07:15:28.602 +02:00 [INF] Get all persons with perosons repository
+2026-03-25 07:15:29.584 +02:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [p].[PersonID], [p].[Address], [p].[CountryID], [p].[DateOfBirth], [p].[Email], [p].[Gender], [p].[PersonName], [p].[ReceivedNewsLetter], [p].[TaxIdNumber], [c].[CountryID], [c].[CountryName]
+FROM [Persons] AS [p]
+LEFT JOIN [Countries] AS [c] ON [p].[CountryID] = [c].[CountryID]
+2026-03-25 07:15:29.667 +02:00 [INF] Time For filtered Persons from database completed in 1066.4 ms
+2026-03-25 07:15:29.684 +02:00 [INF] GetSortedPersons of the PersonsService
+2026-03-25 07:15:29.690 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-25 07:15:29.721 +02:00 [INF] PersonsListActionFilter. {Method Name}
+2026-03-25 07:15:29.729 +02:00 [INF] Executing ViewResult, running view Index.
+2026-03-25 07:15:29.876 +02:00 [INF] Executed ViewResult - view Index executed in 148.2825ms.
+2026-03-25 07:15:29.882 +02:00 [INF] Executed action CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI) in 1419.0523ms
+2026-03-25 07:15:29.885 +02:00 [INF] Executed endpoint 'CRUDExample.Controllers.PersonsController.Index (ContactsManager.UI)'
+2026-03-25 07:15:29.888 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 25 Mar 2026 05:15:29 GMT
+Server: Kestrel
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+My-Custom-Key-From-Action-Attribute: [Redacted]
+My-Custom-Controller-Key-From-Attribute: [Redacted]
+2026-03-25 07:15:29.891 +02:00 [INF] HTTP GET / responded 200 in 1507.3744 ms
+2026-03-25 07:15:29.920 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/ - 200 null text/html; charset=utf-8 1656.7582ms
+2026-03-25 07:15:29.933 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/StyleSheet.css - null null
+2026-03-25 07:15:29.939 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-25 07:15:29.941 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /StyleSheet.css
+Accept: text/css,*/*;q=0.1
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+sec-ch-ua-platform: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-25 07:15:29.951 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 11.7459ms
+2026-03-25 07:15:29.968 +02:00 [INF] Sending file. Request path: '/StyleSheet.css'. Physical path: 'D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css'
+2026-03-25 07:15:29.972 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/css
+Date: Wed, 25 Mar 2026 05:15:29 GMT
+Server: Kestrel
+Accept-Ranges: bytes
+ETag: [Redacted]
+Last-Modified: Wed, 11 Mar 2026 08:51:15 GMT
+Content-Length: 10279
+2026-03-25 07:15:29.974 +02:00 [INF] HTTP GET /StyleSheet.css responded 200 in 32.9510 ms
+2026-03-25 07:15:29.981 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/StyleSheet.css - 200 10279 text/css 48.23ms
+2026-03-25 07:15:30.083 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-25 07:15:30.143 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 59.8735ms
+2026-03-25 07:15:32.296 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/Account/Register - null null
+2026-03-25 07:15:32.308 +02:00 [INF] Request:
+Protocol: HTTP/1.1
+Method: GET
+Scheme: http
+PathBase: 
+Path: /Account/Register
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Connection: keep-alive
+Host: localhost:5205
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: en-GB,en;q=0.9,ar-EG;q=0.8,ar;q=0.7,en-US;q=0.6,es;q=0.5
+Cookie: [Redacted]
+Referer: [Redacted]
+Upgrade-Insecure-Requests: [Redacted]
+sec-ch-ua: [Redacted]
+sec-ch-ua-mobile: [Redacted]
+sec-ch-ua-platform: [Redacted]
+Sec-Fetch-Site: [Redacted]
+Sec-Fetch-Mode: [Redacted]
+Sec-Fetch-User: [Redacted]
+Sec-Fetch-Dest: [Redacted]
+2026-03-25 07:15:32.315 +02:00 [INF] Executing endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2026-03-25 07:15:32.319 +02:00 [INF] Route matched with {action = "Register", controller = "Account"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller ContactsManager.UI.Controllers.AccountController (ContactsManager.UI).
+2026-03-25 07:15:32.327 +02:00 [INF] Executing ViewResult, running view Register.
+2026-03-25 07:15:32.400 +02:00 [INF] Executed ViewResult - view Register executed in 75.135ms.
+2026-03-25 07:15:32.404 +02:00 [INF] Executed action ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI) in 79.5289ms
+2026-03-25 07:15:32.407 +02:00 [INF] Executed endpoint 'ContactsManager.UI.Controllers.AccountController.Register (ContactsManager.UI)'
+2026-03-25 07:15:32.409 +02:00 [INF] Response:
+StatusCode: 200
+Content-Type: text/html; charset=utf-8
+Date: Wed, 25 Mar 2026 05:15:31 GMT
+Server: Kestrel
+Cache-Control: [Redacted]
+Pragma: [Redacted]
+Set-Cookie: [Redacted]
+Transfer-Encoding: chunked
+My-Custom-Global-Key: [Redacted]
+X-Frame-Options: [Redacted]
+2026-03-25 07:15:32.412 +02:00 [INF] HTTP GET /Account/Register responded 200 in 103.9715 ms
+2026-03-25 07:15:32.418 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/Account/Register - 200 null text/html; charset=utf-8 121.8557ms
+2026-03-25 07:15:32.462 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-25 07:15:32.470 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_framework/aspnetcore-browser-refresh.js - 200 16521 application/javascript; charset=utf-8 7.0803ms
+2026-03-25 07:15:32.477 +02:00 [INF] Request starting HTTP/1.1 GET http://localhost:5205/_vs/browserLink - null null
+2026-03-25 07:15:32.498 +02:00 [INF] Request finished HTTP/1.1 GET http://localhost:5205/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.1397ms

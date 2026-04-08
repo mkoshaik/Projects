@@ -1,0 +1,13 @@
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\StyleSheet.css
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\jquery.min.js
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\jquery.validate.unobtrusive.min.js
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\favicon.ico
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\error.svg
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.UI\wwwroot\jquery.validate.min.js
+wwwroot\error.svg
+wwwroot\favicon.ico
+wwwroot\jquery.min.js
+wwwroot\jquery.validate.min.js
+wwwroot\jquery.validate.unobtrusive.min.js
+wwwroot\Rotativa\wkhtmltopdf.exe
+wwwroot\StyleSheet.css

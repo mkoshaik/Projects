@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Harsha Course\\CitiesManagerSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\controllers\\v1\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\controllers\\v1\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\controllers\\v2\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\controllers\\v2\\citiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\controllers\\customcontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\controllers\\customcontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\api.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\api.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|d:\\harsha course\\citiesmanagersolution\\citiesmanager.webapi\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177E4058-1260-4007-ADC9-F9CBFC022886}|CitiesManager.WebAPI\\CitiesManager.WebAPI.csproj|solutionrelative:citiesmanager.webapi\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomControllerBase.cs",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\CustomControllerBase.cs",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Controllers\\CustomControllerBase.cs",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\CustomControllerBase.cs",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Controllers\\CustomControllerBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:08:52.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Program.cs",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Program.cs",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:31:05.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CitiesController.cs",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\v2\\CitiesController.cs",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Controllers\\v2\\CitiesController.cs",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\v2\\CitiesController.cs",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Controllers\\v2\\CitiesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:53:39.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CitiesController.cs",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\v1\\CitiesController.cs",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Controllers\\v1\\CitiesController.cs",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\v1\\CitiesController.cs",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Controllers\\v1\\CitiesController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAxwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:08:59.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "api.xml",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\api.xml",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\api.xml",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\api.xml",
+              "RelativeToolTip": "CitiesManager.WebAPI\\api.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-04-05T14:11:45.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Controllers\\TestController.cs",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Controllers\\TestController.cs",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:57:07.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Harsha Course\\CitiesManagerSolution\\CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CitiesManager.WebAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-01T12:32:31.98Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

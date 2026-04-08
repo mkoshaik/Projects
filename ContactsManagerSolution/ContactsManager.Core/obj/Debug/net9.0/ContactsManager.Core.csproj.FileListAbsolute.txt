@@ -1,0 +1,12 @@
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.AssemblyInfoInputs.cache
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.AssemblyInfo.cs
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.csproj.CoreCompileInputs.cache
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.csproj.AssemblyReference.cache
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\bin\Debug\net9.0\ContactsManager.Core.deps.json
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\bin\Debug\net9.0\ContactsManager.Core.dll
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\bin\Debug\net9.0\ContactsManager.Core.pdb
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.dll
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\refint\ContactsManager.Core.dll
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ContactsManager.Core.pdb
+D:\Harsha Course\ContactsManagerSolution\ContactsManager.Core\obj\Debug\net9.0\ref\ContactsManager.Core.dll
